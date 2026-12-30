@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs><linearGradient id="mx-rail" x1="7" y1="7" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#20B39F"/><stop offset="1" stop-color="#4874DD"/>
+  </linearGradient></defs>
+  <g stroke="url(#mx-rail)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M8 10h3m6 0h11M8 18h12m6 0h2M8 26h5m6 0h9"/>
+    <circle cx="14" cy="10" r="3"/><circle cx="23" cy="18" r="3"/><circle cx="16" cy="26" r="3"/>
+  </g>
+</svg>

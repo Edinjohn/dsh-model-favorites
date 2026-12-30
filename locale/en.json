@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model favorites",
+    "description": "Save favorite provider/model/effort combinations for one-click switching at the top of the composer model menu or model list. Stored separately and never changes DSH defaults or switching logic."
+  }
+}

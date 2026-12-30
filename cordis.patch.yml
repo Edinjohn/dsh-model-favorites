@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-model-favorites
+      name: 'dsh-model-favorites'
+      config: {}

@@ -195,8 +195,11 @@ window.__ModuleLoader__.load({
       .mxf-level { flex:none; max-width:36%; font-size:12px }
       .mxf-tick { flex:none; width:12px; color:var(--dsw-alias-brand-primary) }
       .mxf-list button[aria-checked=true] .mxf-level { color:var(--dsw-alias-brand-primary) }
-      .mxf-bridge { flex:none; width:100%; align-self:stretch }
-      .mxf-bridge .mxf-list { max-height:min(160px,26vh) }
+      [data-model-menu]:has(.mxf-bridge) { max-height:min(560px, calc(100dvh - 96px)) }
+      .mxf-bridge { display:flex; flex-direction:column; flex:0 1 auto; min-height:0; width:100%; align-self:stretch }
+      .mxf-bridge .mxf-root { display:flex; flex-direction:column; flex:0 1 auto; min-height:0 }
+      .mxf-bridge .mxf-head { flex:none }
+      .mxf-bridge .mxf-list { flex:0 1 auto; min-height:0; max-height:min(168px,26vh) }
       .mxf-error { margin:3px 6px 2px; color:var(--dsw-alias-state-error-primary); font-size:12px; line-height:16px }
     `
     function FavoriteMenu({ t, directory, chooseFavorite, locked, dismiss, reportFailure, sessionId }) {
